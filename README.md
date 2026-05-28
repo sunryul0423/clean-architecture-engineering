@@ -47,4 +47,3 @@ UI는 ViewModel의 `UiState`를 구독하고, ViewModel은 UseCase만 호출합�
 
 - 폴더 구조: `.agents/docs/folder-structure.md`
 - 구현 계획: `.agents/docs/plans/asset-transaction-app-plan.md`
-# clean-architecture-engineering
